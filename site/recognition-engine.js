@@ -2,9 +2,10 @@ import {snapshot} from './segmentation.js';
 import {prepareSegmenter,isolate} from './segmentation-client.js';
 import {prepareDino,dino} from './descriptors.js';
 import {validateCatalog,validateBank,selectGate,matchProducts} from './catalog.js';
+import {runtimePolicy} from './runtime-policy.js';
 let network,modelsReady,products=[];
 export async function prepareModels(){
-  modelsReady??=(async()=>{await prepareSegmenter();await prepareDino();await tf.ready();const base=await tf.loadLayersModel('model/model.json');network=tf.model({inputs:base.inputs,outputs:base.getLayer('conv_pw_13_relu').output});})();
+  modelsReady??=(async()=>{await prepareSegmenter();await prepareDino();const backend=runtimePolicy().tensorBackend;if(backend)await tf.setBackend(backend);await tf.ready();const base=await tf.loadLayersModel('model/model.json');network=tf.model({inputs:base.inputs,outputs:base.getLayer('conv_pw_13_relu').output});})();
   return modelsReady;
 }
 export async function prepare(){
@@ -21,7 +22,9 @@ export async function describeImage(image,seed=[.5,.5]){
   await prepareModels();const fg=await isolate(snapshot(image),seed);return {...fg,features:fg.ok?await features(fg.cut):null};
 }
 export async function recognize(video){
-  const started=performance.now(),fg=await isolate(snapshot(video,768,true));let result={match:false};
+  // Match registration's full-frame segmentation. Cropping before segmentation
+  // can detach small components (e.g. the charm's red ornament) from its body.
+  const started=performance.now(),fg=await isolate(snapshot(video));let result={match:false};
   if(fg.ok){const f=await features(fg.cut);result=matchProducts(f.dino,f.mobile,products);}
   return {...result,regionOK:fg.ok,ms:performance.now()-started};
 }
