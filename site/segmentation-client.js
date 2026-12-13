@@ -1,4 +1,4 @@
-import {runtimePolicy,deadline} from './runtime-policy.js';
+import {deadline} from './runtime-policy.js';
 let worker,ready,count=0,backend,preparing;const pending=new Map();
 function teardown(){worker?.terminate();worker=null;for(const p of pending.values())p.reject(Error('Worker stopped'));pending.clear();}
 function startWorker(){
@@ -14,11 +14,11 @@ async function call(data,transfer=[],ms=60000){
 }
 export async function prepareSegmenter(){
   preparing??=(async()=>{
-    if(!runtimePolicy().preferMainThread&&typeof Worker!=='undefined'&&typeof OffscreenCanvas!=='undefined'){
+    if(typeof Worker!=='undefined'&&typeof OffscreenCanvas!=='undefined'){
       try{startWorker();await call({action:'prepare'},[],180000);backend='worker';return;}catch{teardown();}
     }
     const main=await import('./segmentation.js');await main.prepareSegmenter();backend=main;
-  })();return preparing;
+  })().catch(e=>{preparing=null;throw e;});return preparing;
 }
 export async function isolate(im,seed=[.5,.5]){
   await prepareSegmenter();

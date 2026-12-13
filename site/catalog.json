@@ -7,8 +7,8 @@
       "name": "赤い飾りのチャーム",
       "bank": "products/cream-charm/references.json",
       "thresholds": {
-        "dino": 0.75,
-        "mobile": 0.7
+        "dino": 0.73,
+        "mobile": 0.68
       }
     }
   ],

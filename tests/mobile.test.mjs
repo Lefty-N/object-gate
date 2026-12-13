@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {runtimePolicy,deadline} from '../site/runtime-policy.js';
 import {attachCamera} from '../site/camera-session.js';
-test('iPhone, desktop-mode iPad and Safari use the main-thread/CPU compatibility path',()=>{
+test('iPhone, desktop-mode iPad and Safari select CPU-compatible feature execution',()=>{
   for(const nav of [{userAgent:'Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 Version/27.2 Mobile Safari/604.1'},{userAgent:'CriOS AppleWebKit Safari iPhone'},{userAgent:'AppleWebKit Version/18 Safari',platform:'MacIntel',maxTouchPoints:5},{userAgent:'Macintosh AppleWebKit Version/18.2 Safari/605.1.15'}]){const p=runtimePolicy(nav);assert.equal(p.preferMainThread,true);assert.equal(p.tensorBackend,'cpu');}
   assert.equal(runtimePolicy({userAgent:'Linux Android AppleWebKit Chrome/130 Safari/537.36'}).preferMainThread,false);
 });

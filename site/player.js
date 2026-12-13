@@ -1,11 +1,15 @@
 import * as recognition from './recognition-engine.js';
-import {attachCamera} from './camera-session.js';
+import {attachCamera,openStableCamera} from './camera-session.js';
 import {deadline} from './runtime-policy.js';
 
 export async function mountGate({engine=recognition,media=navigator.mediaDevices}={}){
   const $=id=>document.getElementById(id),gate=document.querySelector('.gate'),video=$('camera');
-  const latch=PrecisionCore.stable();
-  let loaded=false,stream=null,generation=0,inFlight=false,requesting=false,facing='environment',multiple=false,success=false,candidateId=null,restartWhenIdle=false;
+  const latch=PrecisionCore.stable({frames:2,holdMs:450});
+  let loaded=false,modelsReady=false,preparing=null,stream=null,generation=0,inFlight=false,requesting=false,facing='environment',multiple=false,success=false,candidateId=null,restartWhenIdle=false;
+  function warm(){
+    preparing??=deadline(Promise.resolve().then(()=>engine.prepareModels?.()),240000,'Preparation timed out').then(()=>{modelsReady=true;}).catch(e=>{preparing=null;throw e;});
+    return preparing;
+  }
   function status(text){if($('status').textContent!==text)$('status').textContent=text;}
   function controls(){
     $('start').hidden=!!stream||requesting||success;$('start').disabled=!loaded||inFlight||requesting;
@@ -34,12 +38,12 @@ export async function mountGate({engine=recognition,media=navigator.mediaDevices
     const id=generation;requesting=true;controls();status('カメラの使用を許可してください。');
     try{
       if(!isSecureContext||!media?.getUserMedia){const e=Error();e.name='UnsupportedCamera';throw e;}
-      const received=await media.getUserMedia({video:{facingMode:{ideal:facing},width:{ideal:1280},height:{ideal:720},frameRate:{ideal:15,max:30}},audio:false});
-      if(id!==generation){received.getTracks().forEach(track=>track.stop());return;}
-      stream=received;$('placeholder').hidden=true;await attachCamera(video,stream);if(id!==generation)return;
-      requesting=false;video.hidden=false;$('placeholder').hidden=true;gate.dataset.state='scanning';controls();status('手元の鍵を枠の中央に映してください。');
-      media.enumerateDevices?.().then(devices=>{multiple=devices.filter(d=>d.kind==='videoinput').length>1;if(id===generation)controls();}).catch(()=>{});
-      scan(id);
+      const opened=await openStableCamera(media,facing,()=>id!==generation);
+      if(id!==generation){opened.stream.getTracks().forEach(track=>track.stop());return;}
+      stream=opened.stream;multiple=opened.multiple;$('placeholder').hidden=true;await attachCamera(video,stream);if(id!==generation)return;
+      requesting=false;video.hidden=false;$('placeholder').hidden=true;gate.dataset.state='scanning';controls();
+      status(modelsReady?'手元の鍵を枠の中央に映してください。':'カメラはそのままで、少しお待ちください。');
+      await warm();if(id!==generation)return;status('手元の鍵を枠の中央に映してください。');scan(id);
     }catch(e){
       if(id!==generation)return;stop();gate.dataset.state='ready';
       status(e.name==='NotAllowedError'?'カメラの使用を許可して、もう一度お試しください。':e.name==='UnsupportedCamera'?'このブラウザではカメラをひらけません。別のブラウザでお試しください。':'カメラをひらけませんでした。もう一度お試しください。');
@@ -52,9 +56,11 @@ export async function mountGate({engine=recognition,media=navigator.mediaDevices
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&(stream||requesting)){stop();gate.dataset.state='ready';status('準備ができたら、もう一度かざしてください。');}});
   window.addEventListener('pagehide',stop);
   window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
-  const patience=setTimeout(()=>{if(!loaded)status('はじめての準備には、少し時間がかかります。このままお待ちください。');},7000);
-  try{const config=await deadline(engine.prepare(),240000,'Preparation timed out');document.querySelector('.brand p').textContent=config.brand;document.title=config.brand+'｜物語の入口';const heading=$('gate-title');heading.replaceChildren();config.headline.forEach((line,i)=>{if(i)heading.append(document.createElement('br'));heading.append(document.createTextNode(line));});document.querySelector('.instruction').textContent=config.instruction;loaded=true;gate.dataset.state='ready';status('カメラをひらいて、手元の鍵をかざしてください。');controls();}
+  const patience=setTimeout(()=>{if(!modelsReady)status('はじめての準備には、少し時間がかかります。このままお待ちください。');},7000);
+  try{const config=await deadline(engine.prepare(),30000,'Preparation timed out');document.querySelector('.brand p').textContent=config.brand;document.title=config.brand+'｜物語の入口';const heading=$('gate-title');heading.replaceChildren();config.headline.forEach((line,i)=>{if(i)heading.append(document.createElement('br'));heading.append(document.createTextNode(line));});document.querySelector('.instruction').textContent=config.instruction;loaded=true;gate.dataset.state='ready';status('カメラをひらいて、手元の鍵をかざしてください。');controls();
+    // Paint the available camera control before any heavy model initialization.
+    setTimeout(()=>warm().catch(()=>{if(!stream)status('カメラをひらいて、もう一度お試しください。');}).finally(()=>clearTimeout(patience)),0);}
   catch{gate.dataset.state='error';status('準備ができませんでした。Safariでページを再読み込みしてお試しください。');}
-  finally{clearTimeout(patience);}
+  finally{if(!loaded)clearTimeout(patience);}
 }
 if(document.body.dataset.qaManual!=='true')mountGate();

@@ -1,4 +1,4 @@
-// WebKit can expose OffscreenCanvas without supporting the complete worker/GL path.
+// Apple devices use CPU features; segmentation workers are capability-tested with a main-thread fallback.
 export function runtimePolicy(nav=globalThis.navigator||{}){
   const ua=nav.userAgent||'',appleMobile=/iPhone|iPad|iPod/.test(ua)||(nav.platform==='MacIntel'&&nav.maxTouchPoints>1);
   const safari=/AppleWebKit/.test(ua)&&!/Chrome|Chromium|Edg|OPR|Firefox|FxiOS|CriOS/.test(ua);
