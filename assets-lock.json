@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "interactive_segmentation.task",
+      "url": "https://huggingface.co/litert-community/MediaPipe-InteractiveSegmenter-MagicTouch/resolve/61de3ef0dcf18e1ad21636bb206439dff5cf516d/interactive_segmentation.task",
+      "bytes": 30525312,
+      "sha256": "38431bc66b883404e8397f74c3579404315b9b52b04a46c6346fe906a7309b03"
+    },
+    {
+      "path": "dino/model.onnx",
+      "url": "https://huggingface.co/Xenova/dinov2-small/resolve/c2bb04a51fab207c420665f1946016107bffc701/onnx/model.onnx",
+      "bytes": 88459888,
+      "sha256": "83141175ec78b4ff9a2bb58a4c7c264ba0054d1c2e122e5a8114b79a8d4179ea"
+    },
+    {
+      "path": "model/group1-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group1-shard1of1",
+      "bytes": 3456,
+      "sha256": "ac47f5e879eee80e5a3dd34e0c4b603c008c22697bd385a807b552196469cf8d"
+    },
+    {
+      "path": "model/group10-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group10-shard1of1",
+      "bytes": 36864,
+      "sha256": "d1e1d589dd26aa17b8e7a7de103b941a43001f61cb3d59d5c237aacf9a9cef29"
+    },
+    {
+      "path": "model/group11-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group11-shard1of1",
+      "bytes": 16384,
+      "sha256": "32e4d7d093e54f8bfbf1d114695b3e3ad62cd8677903010c65bed89aac19c302"
+    },
+    {
+      "path": "model/group12-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group12-shard1of1",
+      "bytes": 512,
+      "sha256": "2460ac8019d24487c3d4ac62ecd6070c457d5cba907de5c6574adfad899987de"
+    },
+    {
+      "path": "model/group13-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group13-shard1of1",
+      "bytes": 2304,
+      "sha256": "050245f715febbb7cb23ef89c2785441f5ff1a40189e290e81b7f90f13561ffe"
+    },
+    {
+      "path": "model/group14-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group14-shard1of1",
+      "bytes": 1024,
+      "sha256": "0f547921c1176411876a109a32f3753fdbd0ed14b4a98b179b31cd3c53752c7e"
+    },
+    {
+      "path": "model/group15-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group15-shard1of1",
+      "bytes": 4608,
+      "sha256": "47337dadf5b8c0e796cc8b379df6267fc19001436636c068026acdf287d7e9f9"
+    },
+    {
+      "path": "model/group16-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group16-shard1of1",
+      "bytes": 2048,
+      "sha256": "a850a0cbcf85ec192302a012c153eae688e4256bae59205fa4b4509855b37d20"
+    },
+    {
+      "path": "model/group17-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group17-shard1of1",
+      "bytes": 4608,
+      "sha256": "49f5a8ba9bebfbf9b336bd040abc6d4842497a3d47a396e8876cf0c704cf5325"
+    },
+    {
+      "path": "model/group18-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group18-shard1of1",
+      "bytes": 2048,
+      "sha256": "8cec047146c18f723aaa728aa38ca2f2b04bacd9992eeb2aba3f07aa44ce00fc"
+    },
+    {
+      "path": "model/group19-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group19-shard1of1",
+      "bytes": 9216,
+      "sha256": "1427f5a54802f9a058909705bb533ac4ecb94b617987e691c74cc3f2beea3f63"
+    },
+    {
+      "path": "model/group2-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group2-shard1of1",
+      "bytes": 512,
+      "sha256": "926336e665f89179ae48d22b321ef040d3d8e3c4934c7c34723dbd1de3586392"
+    },
+    {
+      "path": "model/group20-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group20-shard1of1",
+      "bytes": 4096,
+      "sha256": "d24cf40560fc4ad7a7842c9c17c3230c2a30633ac0ed397022bbbbe3f83f053c"
+    },
+    {
+      "path": "model/group21-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group21-shard1of1",
+      "bytes": 9216,
+      "sha256": "5b8541d7f40659d311f46cf83bc0c1c4429b0b8efeeb98d91a98d56492ecbe36"
+    },
+    {
+      "path": "model/group22-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group22-shard1of1",
+      "bytes": 4096,
+      "sha256": "8bc3f01dc12e506d8cad386abeef95fda46a79ca0d83798595664fee72283c20"
+    },
+    {
+      "path": "model/group23-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group23-shard1of1",
+      "bytes": 18432,
+      "sha256": "0468e6901ec155cf9f2d8e4dc7f4b7dbbd8eec6ea857d0a2b7a7eb1b737089d9"
+    },
+    {
+      "path": "model/group24-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group24-shard1of1",
+      "bytes": 8192,
+      "sha256": "3fef53547ee5e03d641edecdba198262e51e2fa659b43fee258a119bd12cf69e"
+    },
+    {
+      "path": "model/group25-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group25-shard1of1",
+      "bytes": 18432,
+      "sha256": "c966a3f767bf9ca947c8a8606d77eb7ab42a294ea273b238dbcdde6a46d6b8d8"
+    },
+    {
+      "path": "model/group26-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group26-shard1of1",
+      "bytes": 8192,
+      "sha256": "0ca49a466f72a989190a937f8743b251c23a7f5030b777d24c97ae8e259415ab"
+    },
+    {
+      "path": "model/group27-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group27-shard1of1",
+      "bytes": 18432,
+      "sha256": "96e41ae0bb8880e0c0fdc4c9126fef1c642bfbbd04c2170b05dffd2111493026"
+    },
+    {
+      "path": "model/group28-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group28-shard1of1",
+      "bytes": 8192,
+      "sha256": "ef5ad407e32120b20370ba6a54cdf03f339f6ace8fb7415348ac568285e5ec8f"
+    },
+    {
+      "path": "model/group29-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group29-shard1of1",
+      "bytes": 4100000,
+      "sha256": "bfd7420872d4bceb70b686cb0c80fffb6530a6b43f5a86238504c2837707a211"
+    },
+    {
+      "path": "model/group3-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group3-shard1of1",
+      "bytes": 1152,
+      "sha256": "e8f32b3d128117cc17ff7e6577806a1af8db83045a036fb6c6bf5ee5f28a9235"
+    },
+    {
+      "path": "model/group30-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group30-shard1of1",
+      "bytes": 8192,
+      "sha256": "2399805be0d87c6787065c05bb40dfef2d3f5085d9313091c79c653454212aa2"
+    },
+    {
+      "path": "model/group31-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group31-shard1of1",
+      "bytes": 1048576,
+      "sha256": "9df450b5a6c9272224ba9114878f2513c3d7a4662a5d7e68562b44d1a21bcebd"
+    },
+    {
+      "path": "model/group32-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group32-shard1of1",
+      "bytes": 8192,
+      "sha256": "b6530681265b4869dad58babd4070d59539dd17bd5e1b007a376bf4f8aa8975c"
+    },
+    {
+      "path": "model/group33-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group33-shard1of1",
+      "bytes": 1048576,
+      "sha256": "df0f5e2fa512880a1f75002fcd0f953ba2b96222aa869772435701296ade8674"
+    },
+    {
+      "path": "model/group34-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group34-shard1of1",
+      "bytes": 8192,
+      "sha256": "885bb00463357c8ff83e8405c71e18663b3661886d80fcbfb8c135bafd4a99d9"
+    },
+    {
+      "path": "model/group35-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group35-shard1of1",
+      "bytes": 2097152,
+      "sha256": "c1ae02f6cd5759a0550639e91918f2186a8331b9b711a97d73c97ea44cd28f17"
+    },
+    {
+      "path": "model/group36-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group36-shard1of1",
+      "bytes": 16384,
+      "sha256": "f6997576dcb181aaed44a6c1eaf221f2a1cc4257fd29816a328c0e5a7230e81e"
+    },
+    {
+      "path": "model/group37-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group37-shard1of1",
+      "bytes": 4194304,
+      "sha256": "1612f176208636c5e83bb31652cefd0fa8d2a3af8369ded349231552fe54c737"
+    },
+    {
+      "path": "model/group38-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group38-shard1of1",
+      "bytes": 16384,
+      "sha256": "61020647623bcf0359f743e4244ff93a1bf81d3002e29ef33117897b3e57cd29"
+    },
+    {
+      "path": "model/group39-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group39-shard1of1",
+      "bytes": 1024,
+      "sha256": "b2fca54b325e305fb0e024910e11d80474d013262d85bac7f1eb64c5f58fe266"
+    },
+    {
+      "path": "model/group4-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group4-shard1of1",
+      "bytes": 18432,
+      "sha256": "825588712ad3472b2c3b38cc44902e527b7a2f445cb597ae40a2cbc51977167c"
+    },
+    {
+      "path": "model/group40-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group40-shard1of1",
+      "bytes": 32768,
+      "sha256": "c3f84328d85fb80b0ce341b2481fb1b9c71ab521f9f98fdd27451c727e00e302"
+    },
+    {
+      "path": "model/group41-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group41-shard1of1",
+      "bytes": 2048,
+      "sha256": "1ca13d51a3434ff2dcb156c1cc6d44975d0e915d5c178e0b7b37fdc71846f939"
+    },
+    {
+      "path": "model/group42-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group42-shard1of1",
+      "bytes": 65536,
+      "sha256": "e74d4ab14b8137393eaf3e1eab8ac4a6ad5508148802a91631b2da23b987ecea"
+    },
+    {
+      "path": "model/group43-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group43-shard1of1",
+      "bytes": 2048,
+      "sha256": "9adab0633661a9417f8abe693b5e1aa53f33868aa542d0bba9eb06afc1e49ae1"
+    },
+    {
+      "path": "model/group44-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group44-shard1of1",
+      "bytes": 131072,
+      "sha256": "31a0da2cee66a6fa5b85d087b98f967a1566a05a6871abadb198cfc7094e3dc7"
+    },
+    {
+      "path": "model/group45-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group45-shard1of1",
+      "bytes": 4096,
+      "sha256": "b4e9c284d376ab48186ed8629d396c4a02cb76bc3c89837f6c936a1f26234834"
+    },
+    {
+      "path": "model/group46-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group46-shard1of1",
+      "bytes": 262144,
+      "sha256": "752f6b8009dfc953e2e0e4d66d2c0d81f52efa4a9280c4013e9d928c03e90c24"
+    },
+    {
+      "path": "model/group47-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group47-shard1of1",
+      "bytes": 4096,
+      "sha256": "e32ad47dd3800ac264dbb7687ed73e453b09368fe35c7e7ce27c63dd8262e88e"
+    },
+    {
+      "path": "model/group48-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group48-shard1of1",
+      "bytes": 524288,
+      "sha256": "b2b63567b6fa40c5231451a3a4a1ec94ee45aa80bb802c166ba93f470c53a3f9"
+    },
+    {
+      "path": "model/group49-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group49-shard1of1",
+      "bytes": 8192,
+      "sha256": "19212241aa418c35ca5e9d83c4bac8b9be9abd4a48ac5f01e912c14bc6a23b7b"
+    },
+    {
+      "path": "model/group5-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group5-shard1of1",
+      "bytes": 8192,
+      "sha256": "974e18c0dc5b9a6019858d30a5565577f0d8ea312026ac085a408f79d536cf20"
+    },
+    {
+      "path": "model/group50-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group50-shard1of1",
+      "bytes": 1048576,
+      "sha256": "1fb6d436f6334c585615d69786a7d5530f0302e23dbdedff27b73097a82a7cf0"
+    },
+    {
+      "path": "model/group51-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group51-shard1of1",
+      "bytes": 8192,
+      "sha256": "95950eba41daa55425261a1a544bb22f0fa7a52a08d1780b096a4c0d3c749cb4"
+    },
+    {
+      "path": "model/group52-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group52-shard1of1",
+      "bytes": 1048576,
+      "sha256": "a072338a6d7b5df47e673e454a6b35d34c6c055a7fbd355a84db78811fdaa1c5"
+    },
+    {
+      "path": "model/group53-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group53-shard1of1",
+      "bytes": 8192,
+      "sha256": "9fdde22824b7e5cb812fb8479eeba2a2da2fe1abee8bb532ec202909339e03b6"
+    },
+    {
+      "path": "model/group54-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group54-shard1of1",
+      "bytes": 1048576,
+      "sha256": "887b0cac140eb3004f6f0ec265580c4681ad9277d8d2c88773373c0159e07188"
+    },
+    {
+      "path": "model/group55-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group55-shard1of1",
+      "bytes": 8192,
+      "sha256": "e1a37a68fe9411f21df16e0c2c4ddd0099a590f3728c1dfc1f95eb43025659eb"
+    },
+    {
+      "path": "model/group6-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group6-shard1of1",
+      "bytes": 18432,
+      "sha256": "9b4d71617f631e117d1b79254977e6dced7388bd611db803cbf6d792054f1294"
+    },
+    {
+      "path": "model/group7-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group7-shard1of1",
+      "bytes": 8192,
+      "sha256": "9433ee1ea01855ce72da0a1025b708ac55dec728e309c9089c1c7dffa18a86b0"
+    },
+    {
+      "path": "model/group8-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group8-shard1of1",
+      "bytes": 18432,
+      "sha256": "cc8b9923e8c1715bc1d49123a62d66972b4189a5683121ee59780ed15f1265c8"
+    },
+    {
+      "path": "model/group9-shard1of1",
+      "url": "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_1.0_224/group9-shard1of1",
+      "bytes": 8192,
+      "sha256": "d5a6eb3aca535d2e29d6abe60e487f2a56fab1397af6b65bcfe23b8e248b456f"
+    }
+  ]
+}

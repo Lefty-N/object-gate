@@ -1,0 +1,38 @@
+[
+  {
+    "file": "mediapipe-LICENSE",
+    "url": "https://raw.githubusercontent.com/google-ai-edge/mediapipe/master/LICENSE",
+    "bytes": 12331,
+    "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8"
+  },
+  {
+    "file": "dinov2-LICENSE",
+    "url": "https://raw.githubusercontent.com/facebookresearch/dinov2/main/LICENSE",
+    "bytes": 11359,
+    "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+  },
+  {
+    "file": "dinov2-MODEL_CARD",
+    "url": "https://huggingface.co/facebook/dinov2-small/raw/main/README.md",
+    "bytes": 3033,
+    "sha256": "4c20dca454a8e5c670e8de5c7e6040f512aeca5438516f7623eedc4e3b00599c"
+  },
+  {
+    "file": "onnxruntime-LICENSE",
+    "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.23.2/LICENSE",
+    "bytes": 1073,
+    "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+  },
+  {
+    "file": "onnxruntime-ThirdPartyNotices",
+    "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.23.2/ThirdPartyNotices.txt",
+    "bytes": 326866,
+    "sha256": "e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc"
+  },
+  {
+    "file": "magic-touch-model-card.pdf",
+    "url": "https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MagicTouch.pdf",
+    "bytes": 301841,
+    "sha256": "b4accf5f7be991903646e6dd9765faa6974cdf69c5a9e84841684dffa27df0f1"
+  }
+]

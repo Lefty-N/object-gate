@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#0c1014">
+  <title>Object Gate｜物語の入口</title>
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+  <main class="gate" data-state="loading">
+    <header class="brand"><p>Object Gate</p></header>
+    <section class="invitation" aria-labelledby="gate-title">
+      <p class="eyebrow">物語の入口</p>
+      <h1 id="gate-title">その小さな鍵を、<br>かざして。</h1>
+      <p class="instruction">手元の鍵を、枠の中央に映してください。</p>
+    </section>
+    <div class="viewfinder" id="stage" aria-label="手元の鍵を映すカメラ">
+      <video id="camera" autoplay muted playsinline hidden></video>
+      <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="placeholder" id="placeholder" aria-hidden="true">
+        <svg viewBox="0 0 80 80" fill="none"><path d="M40 11v10m0 38v10M11 40h10m38 0h10"/><circle cx="40" cy="40" r="21"/><circle cx="40" cy="40" r="5"/></svg>
+      </div>
+      <div class="found" id="found" hidden aria-hidden="true"><span>✦</span></div>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite">扉を準備しています…</p>
+    <div class="actions">
+      <button id="start" class="primary" disabled>カメラをひらく<span aria-hidden="true">↗</span></button>
+      <button id="stop" class="secondary" hidden>カメラを閉じる</button>
+      <a id="enter" class="primary" hidden>物語の扉を開く<span aria-hidden="true">→</span></a>
+      <button id="switch" class="secondary" hidden>カメラを切り替える</button>
+    </div>
+    <footer><p>カメラの映像は、端末の外へ送られません。</p></footer>
+  </main>
+  <script src="precision-core.js"></script>
+  <script src="tf.min.js"></script>
+  <script type="module" src="player.js"></script>
+</body>
+</html>

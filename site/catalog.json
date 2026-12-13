@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "defaultGate": "lyrical-scape",
+  "products": [
+    {
+      "id": "cream-charm",
+      "name": "赤い飾りのチャーム",
+      "bank": "products/cream-charm/references.json",
+      "thresholds": {
+        "dino": 0.75,
+        "mobile": 0.7
+      }
+    }
+  ],
+  "gates": [
+    {
+      "id": "lyrical-scape",
+      "brand": "Lyrical Scape",
+      "headline": [
+        "その小さな鍵を、",
+        "かざして。"
+      ],
+      "instruction": "手元の鍵を、枠の中央に映してください。",
+      "routes": [
+        {
+          "productId": "cream-charm",
+          "destination": "https://lefty-n.github.io/lyrical-scape-pilot/?v=ui50"
+        }
+      ]
+    }
+  ]
+}
